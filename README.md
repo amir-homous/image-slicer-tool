@@ -69,15 +69,3 @@ MIT License — free to use and modify.
 
 ---
 
-# 🚀 6. GitHub Push Commands
-
-بعد از ساخت repo:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: avatar slicer tool"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/avatar-slicer-tool.git
-git push -u origin main
-```
